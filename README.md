@@ -1,95 +1,192 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B352A,50:B08968,100:F5EFE6&height=220&section=header&text=Hi,%20I'm%20Anis%20%E2%9C%A6&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Creative%20Mind%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=16" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=20&duration=3000&pause=1000&color=B08968&center=true&vCenter=true&width=500&lines=Computer+Science+Student+%F0%9F%8E%93;Graphics+%26+Multimedia+%F0%9F%8E%A8;Creative+Technology+Explorer;Turning+Ideas+Into+Reality+%E2%9C%A8"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:2B1D16,35:654635,70:A67C5B,100:E8DCCB&text=ANIS%20TUAN%20MOOD&fontSize=48&fontColor=FFF8EF&fontAlignY=38&desc=CREATIVE%20TECHNOLOGIST%20%7C%20DIGITAL%20DREAMER&descSize=13&descAlignY=57&animation=fadeIn" width="100%"/>
 
 <br/>
 
-🎓 **Universiti Teknologi Malaysia**
-
-*Where creativity meets technology.*
-
-![Profile Views](https://komarev.com/ghpvc/?username=Anistuanmood&color=795548&style=flat-square&label=Profile+Views)
-
-</div>
-
----
-
-## ☕ About Me
-
-Hello! I'm Anis, a Computer Science student specialising in **Graphics and Multimedia** at Universiti Teknologi Malaysia (UTM).
-
-I'm passionate about exploring the connection between technology and creativity. I enjoy learning new things, experimenting with digital tools and turning ideas into meaningful projects.
-
-- 🌱 Currently learning C++ and Unity
-- 🎨 Exploring graphics and multimedia
-- 🖨️ Interested in 3D printing and digital design
-- 🤖 Exploring artificial intelligence
-- ✨ Always learning and growing
-
----
-
-## 🤎 Tech Stack & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,github,vscode,unity&theme=light"/>
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=24&duration=3000&pause=1200&color=A67C5B&center=true&vCenter=true&width=600&lines=Welcome+to+my+little+creative+space+%E2%98%95;Designing+with+curiosity+%E2%9C%A6;Learning+through+experimentation+%F0%9F%8C%B7;Building+ideas+into+reality+%E2%9C%A8" />
 
 <br/><br/>
 
-![C++](https://img.shields.io/badge/C++-795548?style=flat-square&logo=cplusplus&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-B08968?style=flat-square&logo=unity&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-4B352A?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-DCC5A1?style=flat-square&logo=visualstudiocode&logoColor=4B352A)
+**COMPUTER SCIENCE STUDENT · GRAPHICS & MULTIMEDIA**
+
+Universiti Teknologi Malaysia (UTM)
+
+<br/>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=Anistuanmood&style=for-the-badge&color=8B6F58&label=VISITORS)](https://github.com/Anistuanmood)
+
+<br/>
+
+*“A little creativity, a little technology, and a lot of curiosity.”*
 
 </div>
 
 ---
 
-## ✧ Featured Projects
+<div align="center">
+
+# 01 — THE PERSON BEHIND THE SCREEN
+
+### ୨୧ A little introduction
+
+</div>
+
+Hello there! I'm **Anis** ♡
+
+I'm a Computer Science student specialising in **Graphics and Multimedia** at Universiti Teknologi Malaysia.
+
+I enjoy exploring the creative side of technology — combining programming, visual design, digital media and innovative ideas to create things that are both functional and meaningful.
+
+For me, technology isn't just about writing code. It's also about imagination, experimentation and discovering new ways to bring ideas to life.
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🌷 JomStudy
+### ☕ Currently
 
-Proposed AI-powered adaptive learning assistant designed to make learning more personalised and engaging.
+- Learning C++ and Unity
+- Exploring digital graphics
+- Experimenting with AI tools
+- Developing creative projects
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🖨️ 3D Printing
+### ✦ Beyond Coding
 
-Exploring digital fabrication, 3D design and creative physical prototypes.
+- 3D printing
+- Multimedia design
+- Digital storytelling
+- Creative problem-solving
 
 </td>
 </tr>
+</table>
 
+<br/>
+
+<div align="center">
+
+`CURIOUS MIND` ✦ `CREATIVE HEART` ✦ `TECH ENTHUSIAST`
+
+</div>
+
+---
+
+<div align="center">
+
+# 02 — MY DIGITAL TOOLKIT
+
+*Tools I use and technologies I'm exploring.*
+
+</div>
+
+<div align="center">
+
+### Programming
+
+<img src="https://skillicons.dev/icons?i=cpp&theme=light"/>
+
+### Creative & Development Tools
+
+<img src="https://skillicons.dev/icons?i=unity,vscode,github&theme=light"/>
+
+<br/><br/>
+
+![C++](https://img.shields.io/badge/C%2B%2B-8B6F58?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Unity](https://img.shields.io/badge/UNITY-A67C5B?style=for-the-badge&logo=unity&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_CODE-C8AD91?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-654635?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+<div align="center">
+
+# 03 — THE CREATIVE ARCHIVE
+
+*Some ideas, experiments and projects from my learning journey.*
+
+</div>
+
+<table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎬 AI Video
+<div align="center">
 
-Experimenting with AI-assisted multimedia production and digital storytelling.
+### 🌷 PROJECT 01
+
+## JomStudy
+
+<img src="https://img.shields.io/badge/AI-LEARNING%20CONCEPT-A67C5B?style=flat-square"/>
+
+</div>
+
+A proposed AI-powered adaptive learning assistant designed to make learning more personalised, interactive and engaging.
+
+**Focus:** Artificial Intelligence · Education Technology
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 💻 C++ Programming
+<div align="center">
 
-Developing programming fundamentals, logical thinking and problem-solving skills.
+### 🧊 PROJECT 02
+
+## 3D Printing
+
+<img src="https://img.shields.io/badge/DIGITAL-FABRICATION-A67C5B?style=flat-square"/>
+
+Exploring the fascinating process of transforming digital designs into physical creations through 3D printing.
+
+**Focus:** 3D Design · Digital Fabrication
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
 
+<div align="center">
+
+### 🎬 PROJECT 03
+
+## AI Video Production
+
+<img src="https://img.shields.io/badge/CREATIVE-MULTIMEDIA-A67C5B?style=flat-square"/>
+
+Experimenting with AI-assisted video creation, visual storytelling and digital content production.
+
+**Focus:** AI Tools · Multimedia
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 🎮 PROJECT 04
+
+## Unity Exploration
+
+<img src="https://img.shields.io/badge/INTERACTIVE-3D%20DEVELOPMENT-A67C5B?style=flat-square"/>
+
+Learning to explore interactive environments and discover the creative possibilities of game development.
+
+**Focus:** Unity · Interactive Graphics
+
+</td>
+</tr>
 <tr>
 <td colspan="2" align="center">
 
-### 🎮 Unity Development
+### 💻 PROJECT 05 — C++ PROGRAMMING
 
-Exploring interactive 3D environments and game development.
+Building a foundation in programming through coding exercises, logical thinking and problem-solving.
+
+**Focus:** C++ · Programming Fundamentals
 
 </td>
 </tr>
@@ -97,75 +194,130 @@ Exploring interactive 3D environments and game development.
 
 ---
 
-## 🌼 Areas of Interest
+<div align="center">
+
+# 04 — THINGS THAT INSPIRE ME
+
+*Fields I'm curious about and would love to explore further.*
+
+</div>
 
 <div align="center">
 
-| Field | Interest |
+| ✧ Interest | ✧ Interest |
 |:---|:---|
-| 🎨 | Computer Graphics |
-| 🤖 | Artificial Intelligence |
-| 🎬 | Multimedia Technology |
-| 🧊 | 3D Modelling |
-| 🎮 | Game Development |
-| 🖨️ | Digital Fabrication |
+| 🎨 Computer Graphics | 🤖 Artificial Intelligence |
+| 🎬 Multimedia Technology | 🧊 3D Modelling |
+| 🎮 Game Development | 🖨️ Digital Fabrication |
+| 💡 Creative Technology | ✨ Digital Innovation |
 
 </div>
 
 ---
 
-## ♡ Activities & Experiences
+<div align="center">
 
-- 🖥️ PC Assembly
-- 🖨️ 3D Printing Training
-- 🏭 Industrial Technology Talks
-- 🎨 Multimedia Poster Design
-- 🎬 AI Video Production
+# 05 — EXPERIENCES & LITTLE MILESTONES
+
+*Every experience adds something to the journey.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%">
+
+### 🖥️ Technical Experience
+
+- PC Assembly
+- 3D Printing Training
+- Industrial Technology Talks
+
+</td>
+<td width="50%">
+
+### 🎨 Creative Experience
+
+- Multimedia Poster Design
+- AI Video Production
+- Digital Content Creation
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
-
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Anistuanmood&show_icons=true&hide_border=true&bg_color=F5EFE6&title_color=4B352A&icon_color=B08968&text_color=795548"/>
+# 06 — MY GITHUB UNIVERSE
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anistuanmood&layout=compact&hide_border=true&bg_color=F5EFE6&title_color=4B352A&text_color=795548"/>
+*Little commits, big dreams.*
+
+<br/>
+
+<img width="90%" src="https://github-readme-stats.vercel.app/api?username=Anistuanmood&show_icons=true&hide_border=true&bg_color=2B1D16&title_color=E8CDB0&icon_color=C49A6C&text_color=F5EBDD&ring_color=A67C5B"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Anistuanmood&hide_border=true&background=F5EFE6&ring=B08968&fire=795548&currStreakLabel=4B352A&sideLabels=795548&dates=795548&currStreakNum=4B352A&sideNums=4B352A"/>
+<img width="80%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anistuanmood&layout=donut-vertical&hide_border=true&bg_color=2B1D16&title_color=E8CDB0&text_color=F5EBDD"/>
+
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Anistuanmood&hide_border=true&background=2B1D16&ring=C49A6C&fire=E8CDB0&currStreakLabel=E8CDB0&sideLabels=E8CDB0&dates=A67C5B&currStreakNum=F5EBDD&sideNums=F5EBDD"/>
 
 </div>
 
 ---
 
-## 🌱 Contribution Activity
-
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Anistuanmood&bg_color=F5EFE6&color=795548&line=B08968&point=4B352A&area=true&hide_border=true)](https://github.com/Anistuanmood)
+# 07 — THE CONTRIBUTION GALLERY
+
+*Every contribution tells a little story.*
+
+<br/>
+
+[![Anis's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Anistuanmood&bg_color=2B1D16&color=E8CDB0&line=C49A6C&point=F5EBDD&area=true&hide_border=true)](https://github.com/Anistuanmood)
 
 </div>
 
 ---
 
-## 💌 Connect With Me
-
 <div align="center">
+
+# 08 — LET'S CONNECT ♡
+
+Whether it's technology, creativity, multimedia or just sharing ideas, I'm always happy to connect!
+
+<br/>
 
 <a href="https://github.com/Anistuanmood">
-<img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-795548?style=for-the-badge&logo=github&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-654635?style=for-the-badge&logo=github&logoColor=white"/>
+
 </a>
 
 <br/><br/>
 
-*Creating little things with big dreams.*
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2B1D16,50:654635,100:A67C5B&height=3&section=header" width="75%"/>
 
-### ☕ Create · Learn · Explore · Grow
+<br/>
 
-**Thank you for visiting my profile! ♡**
+### ☕ A NOTE TO MY FUTURE SELF
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5EFE6,50:B08968,100:4B352A&height=120&section=footer" width="100%"/>
+*Keep creating. Keep exploring. Keep believing in the process.*
+
+<br/>
+
+**CREATE ✦ EXPLORE ✦ LEARN ✦ GROW**
+
+<br/>
+
+<sub>Made with curiosity, creativity & a little coffee. 🤎</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:E8DCCB,50:A67C5B,100:2B1D16"/>
 
 </div>
