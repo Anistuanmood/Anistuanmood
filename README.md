@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="images/anis-github-banner.png" width="100%" alt="Anis - Vintage Botanical Banner"/>
+<img src="73f6f717-bbe4-46f9-b1eb-f0dcf9a54bcd.png" width="100%" alt="Anis - Vintage Botanical Banner"/>
 
 <br/>
 
